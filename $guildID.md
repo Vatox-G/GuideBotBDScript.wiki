@@ -1,0 +1,1 @@
+``` Renvoie l’identidiant de la guilde. ```
